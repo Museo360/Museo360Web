@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour hassounds="0" start="node2" apprev="21036" appversion="7.1.12">
+  <panorama id="node2">
+    <input levelbias="0.400" overlap="1" leveltilesize="510" levelbiashidpi="1.000" levelingpitch="0" height="3030" levelingroll="0" width="3030" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level preload="0" width="3030" predecode="0" height="3030"/>
+      <level preload="0" width="1515" predecode="0" height="1515"/>
+      <level preload="0" width="757" predecode="0" height="757"/>
+      <level preload="1" width="378" predecode="1" height="378"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="9" tilt="0" fov="100" pan="0"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min fovpixel="0.1" tilt="-136" pan="-140"/>
+      <max scaletofit="1" fovstereographic="330" tilt="30" fov="140" fovfisheye="360" pan="150"/>
+    </view>
+    <userdata latitude="" nodeid="node2" customnodeid="" comment="" longitude="" title="" info="" author="" datetime="" tags="fotosmuseo" heading="0" description="" copyright="" source=""/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" border="1" bordercolor="0x000000" wordwrap="1" height="20" backgroundalpha="1" backgroundcolor="0xffffff" borderradius="1" textalpha="1" borderalpha="1" width="180" textcolor="0x000000" background="1"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" mode="3" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot target="-115.1/-6.0/105.3" tilt="-32.59" url="{node3}" id="Point01" skinid="ht_node" description="" title="Ir a Sala 2" pan="-61.49"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" blendtime="1" zoomin="0" enabled="1" zoomafterinfov="140" zoomafteroutfov="40" zoomout="0" type="crossdissolve" zoomoutpause="1" blendcolor="0x000000" zoomspeed="2" delay="none" zoomfov="40"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0" useinautorotation="0"/>
+    <control lockedkeyboard="0" hideabout="0" invertwheel="0" rubberband="0" contextvr="1" simulatemass="1" lockedmouse="0" invertcontrol="1" lockedwheel="0" lockedkeyboardzoom="0" speedwheel="1" dblclickfullscreen="0" sensitivity="8" contextfullscreen="1" zoomcentercursor="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node3">
+    <input levelbias="0.400" overlap="1" leveltilesize="510" levelbiashidpi="1.000" levelingpitch="0" height="1040" levelingroll="0" width="1040" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level preload="0" width="1040" predecode="0" height="1040"/>
+      <level preload="0" width="520" predecode="0" height="520"/>
+      <level preload="1" width="260" predecode="1" height="260"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="9" tilt="0" fov="100" pan="0"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min fovpixel="2" tilt="-42" pan="-165"/>
+      <max scaletofit="1" fovstereographic="330" tilt="30" fov="140" fovfisheye="360" pan="165"/>
+    </view>
+    <userdata latitude="" nodeid="node3" customnodeid="" comment="" longitude="" title="" info="" author="" datetime="" tags="Downloads" heading="0" description="" copyright="" source=""/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" border="1" bordercolor="0x000000" wordwrap="1" height="20" backgroundalpha="1" backgroundcolor="0xffffff" borderradius="1" textalpha="1" borderalpha="1" width="180" textcolor="0x000000" background="1"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" mode="3" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot target="-10.9/6.8/100.0" tilt="-11.53" url="{node4}" id="Point01" skinid="ht_node" description="" title="Ir a la Sala 3" pan="-308.77"/>
+      <hotspot target="15.4/-23.6/140.0" tilt="-22.87" url="{node2}" id="Point02" skinid="ht_node" description="" title="Regresando a la Sala 1" pan="-40.29"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" blendtime="1" zoomin="0" enabled="1" zoomafterinfov="140" zoomafteroutfov="40" zoomout="0" type="crossdissolve" zoomoutpause="1" blendcolor="0x000000" zoomspeed="2" delay="none" zoomfov="40"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0" useinautorotation="0"/>
+    <control lockedkeyboard="0" hideabout="0" invertwheel="0" rubberband="0" contextvr="1" simulatemass="1" lockedmouse="0" invertcontrol="1" lockedwheel="0" lockedkeyboardzoom="0" speedwheel="1" dblclickfullscreen="0" sensitivity="8" contextfullscreen="1" zoomcentercursor="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node4">
+    <input levelbias="0.400" overlap="1" leveltilesize="510" levelbiashidpi="1.000" levelingpitch="0" height="1040" levelingroll="0" width="1040" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level preload="0" width="1040" predecode="0" height="1040"/>
+      <level preload="0" width="520" predecode="0" height="520"/>
+      <level preload="1" width="260" predecode="1" height="260"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start projection="9" tilt="0" fov="100" pan="0"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min fovpixel="2" tilt="-60" pan="0"/>
+      <max scaletofit="1" fovstereographic="330" tilt="50" fov="140" fovfisheye="360" pan="360"/>
+    </view>
+    <userdata latitude="" nodeid="node4" customnodeid="" comment="" longitude="" title="" info="" author="" datetime="" tags="Downloads" heading="0" description="" copyright="" source=""/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" border="1" bordercolor="0x000000" wordwrap="1" height="20" backgroundalpha="1" backgroundcolor="0xffffff" borderradius="1" textalpha="1" borderalpha="1" width="180" textcolor="0x000000" background="1"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" mode="3" handcursor="1" borderalpha="1" bordercolor="0x0000ff"/>
+      <hotspot target="104.8/-3.5/100.0" tilt="-11.8" url="{node3}" id="Point01" skinid="ht_node" description="" title="Regresar a la Sala 2 " pan="-295.6"/>
+      <hotspot target="" tilt="3.05" url="" id="Point02" skinid="ht_info" description="Ayacucho sufrió lo más cruento de la guerra. La población civil&#xa;inocente, aprisionada entre el accionar violento de Sendero Luminoso y las Fuerzas Armadas, fue atacada violentamente una y otra vez. Las cifras de la Comisión de la Verdad y Reconciliación revelan que el 75% de los muertos durante el conflicto fueron civiles quechuahablantes y un 50% ayacuchanos.&#xa;Las huestes de Abimael&#xa;Guzmán no formaban un ejército guerrillero&#xa;convencional y se confundían con la población civil, a la que utilizaban&#xa;de conflicto, las fuerzas del&#xa;Estado no lograron entender y discriminar qué tipo de conflicto se encontraban y muchas veces se reprimió injustamente a poblaciones enteras." title="Retratos de la Historia" pan="-345.24"/>
+    </hotspots>
+    <media/>
+    <transition softedge="0" blendtime="1" zoomin="0" enabled="1" zoomafterinfov="140" zoomafteroutfov="40" zoomout="0" type="crossdissolve" zoomoutpause="1" blendcolor="0x000000" zoomspeed="2" delay="none" zoomfov="40"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" clipsrandom="0" useinautorotation="0"/>
+    <control lockedkeyboard="0" hideabout="0" invertwheel="0" rubberband="0" contextvr="1" simulatemass="1" lockedmouse="0" invertcontrol="1" lockedwheel="0" lockedkeyboardzoom="0" speedwheel="1" dblclickfullscreen="0" sensitivity="8" contextfullscreen="1" zoomcentercursor="1" contextprojections="0"/>
+  </panorama>
+  <masternode>
+    <userdata author="" tags="" description="" comment="" copyright="" title=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+</tour>
